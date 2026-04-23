@@ -63,14 +63,14 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 /* ─── TYPEWRITER TERMINAL ─── */
 const lines = [
   { type: 'cmd', text: 'whoami' },
-  { type: 'out', text: 'yourname', hi: true },
+  { type: 'out', text: 'MaybeMotion', hi: true },
   { type: 'cmd', text: 'uname -a' },
   { type: 'out', text: 'Linux zimaos 6.1.0 #1 SMP x86_64 GNU/Linux' },
   { type: 'cmd', text: 'docker stats --no-stream | wc -l' },
   { type: 'out', text: '6', hi: true },
   { type: 'cmd', text: 'uptime -p' },
   { type: 'out', text: 'up 18 days, 4 hours, 22 minutes', hi: true },
-  { type: 'cmd', text: 'cat /etc/motd' },
+  { type: 'cmd', text: 'cd /Documents//Website/motd' },
   { type: 'out', text: '// welcome to the lab.' },
 ];
 
