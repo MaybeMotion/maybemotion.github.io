@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>// projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="aurora"></div>
+<div class="aurora2"></div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#"><span>//</span> yourname</a>
+  <ul class="nav-links">
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-tag">Portfolio · Home Lab · Projects</p>
+  <h1>
+    Building things<br>
+    <span class="line2">in the dark.</span>
+  </h1>
+  <p class="hero-sub">
+    Self-hosted infrastructure, side projects, and engineering experiments — all running from a home server rack.
+    This is where I document what I build.
+  </p>
+  <div class="hero-cta">
+    <a href="#projects" class="btn btn-primary">↓ View Projects</a>
+    <a href="#contact" class="btn btn-ghost">Get in touch</a>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    scroll to explore
+  </div>
+
+  <!-- Decorative grid -->
+  <div class="hero-grid">
+    <svg viewBox="0 0 500 800" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="gfade" cx="50%" cy="50%">
+          <stop offset="0%" stop-color="rgba(168,85,247,0.12)"/>
+          <stop offset="100%" stop-color="rgba(168,85,247,0)"/>
+        </radialGradient>
+      </defs>
+      <g stroke="rgba(168,85,247,0.12)" stroke-width="0.5" fill="none">
+        <line x1="50"  y1="0" x2="50"  y2="800"/>
+        <line x1="100" y1="0" x2="100" y2="800"/>
+        <line x1="150" y1="0" x2="150" y2="800"/>
+        <line x1="200" y1="0" x2="200" y2="800"/>
+        <line x1="250" y1="0" x2="250" y2="800"/>
+        <line x1="300" y1="0" x2="300" y2="800"/>
+        <line x1="350" y1="0" x2="350" y2="800"/>
+        <line x1="400" y1="0" x2="400" y2="800"/>
+        <line x1="450" y1="0" x2="450" y2="800"/>
+        <line x1="0" y1="80"  x2="500" y2="80"/>
+        <line x1="0" y1="160" x2="500" y2="160"/>
+        <line x1="0" y1="240" x2="500" y2="240"/>
+        <line x1="0" y1="320" x2="500" y2="320"/>
+        <line x1="0" y1="400" x2="500" y2="400"/>
+        <line x1="0" y1="480" x2="500" y2="480"/>
+        <line x1="0" y1="560" x2="500" y2="560"/>
+        <line x1="0" y1="640" x2="500" y2="640"/>
+        <line x1="0" y1="720" x2="500" y2="720"/>
+      </g>
+      <circle cx="200" cy="320" r="3"   fill="rgba(168,85,247,0.5)"/>
+      <circle cx="350" cy="160" r="2"   fill="rgba(168,85,247,0.4)"/>
+      <circle cx="100" cy="480" r="2.5" fill="rgba(168,85,247,0.35)"/>
+      <circle cx="450" cy="400" r="2"   fill="rgba(168,85,247,0.3)"/>
+      <circle cx="250" cy="560" r="3.5" fill="rgba(168,85,247,0.4)"/>
+      <ellipse cx="280" cy="380" rx="180" ry="220" fill="url(#gfade)"/>
+    </svg>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <p class="section-label reveal">Selected work</p>
+  <h2 class="section-title reveal">Projects</h2>
+  <div class="section-divider reveal"></div>
+
+  <div class="projects-grid">
+
+    <!-- FEATURED -->
+    <div class="card featured reveal" data-modal="homeserver">
+      <div class="card-body">
+        <div class="card-glow"></div>
+        <div class="card-icon">🖥️</div>
+        <div class="card-tags">
+          <span class="tag">ZimaOS</span>
+          <span class="tag">Self-hosted</span>
+          <span class="tag">Nginx</span>
+          <span class="tag">Docker</span>
+        </div>
+        <h3>Home Server Lab</h3>
+        <p>A fully self-hosted home server running ZimaOS, serving multiple Docker containers, reverse proxied through Nginx — including this very site. Handles media, dev tools, and network monitoring.</p>
+        <div class="card-footer">
+          <div class="card-status"><div class="status-dot"></div>Online &amp; running</div>
+          <span class="card-arrow">→</span>
+        </div>
+      </div>
+      <div class="card-visual">
+        <div><span class="cmt"># docker ps --format</span></div>
+        <div><span class="kw">CONTAINER ID</span>   <span class="str">IMAGE</span>            <span class="num">STATUS</span></div>
+        <div>a3f1c9d2e4b0   <span class="str">nginx:alpine</span>     <span class="num">Up 18 days</span></div>
+        <div>7b82e0f3a1c5   <span class="str">portainer/ce</span>     <span class="num">Up 18 days</span></div>
+        <div>c4d9a1f2b8e3   <span class="str">plex:latest</span>      <span class="num">Up 12 days</span></div>
+        <div>e5f2b3c9d0a1   <span class="str">uptime-kuma</span>      <span class="num">Up 18 days</span></div>
+        <div>d0a8c5e2f1b4   <span class="str">nextcloud</span>        <span class="num">Up 9 days</span></div>
+        <div><span class="cmt"># uptime: 18d 4h 22m</span></div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card reveal" data-modal="nginx">
+      <div class="card-glow"></div>
+      <div class="card-icon">⚡</div>
+      <div class="card-tags"><span class="tag">Nginx</span><span class="tag">SSL</span><span class="tag">Networking</span></div>
+      <h3>Reverse Proxy Setup</h3>
+      <p>Configured Nginx as a reverse proxy for all home services with Let's Encrypt SSL, custom domain routing, and rate limiting across containers.</p>
+      <div class="card-footer">
+        <div class="card-status"><div class="status-dot"></div>Active</div>
+        <span class="card-arrow">→</span>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card reveal" data-modal="monitor">
+      <div class="card-glow"></div>
+      <div class="card-icon">📊</div>
+      <div class="card-tags"><span class="tag">Uptime Kuma</span><span class="tag">Grafana</span><span class="tag">Monitoring</span></div>
+      <h3>Network Monitoring Stack</h3>
+      <p>Real-time uptime monitoring with Uptime Kuma, full metrics dashboards in Grafana, and alert routing via Telegram bot for instant downtime notifications.</p>
+      <div class="card-footer">
+        <div class="card-status"><div class="status-dot"></div>Monitoring</div>
+        <span class="card-arrow">→</span>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card reveal" data-modal="automation">
+      <div class="card-glow"></div>
+      <div class="card-icon">🤖</div>
+      <div class="card-tags"><span class="tag">Python</span><span class="tag">Cron</span><span class="tag">Bash</span></div>
+      <h3>Server Automation Scripts</h3>
+      <p>Collection of Python and Bash scripts for automated backups, log rotation, container health checks, and nightly system reports delivered via email.</p>
+      <div class="card-footer">
+        <div class="card-status"><div class="status-dot amber"></div>In Progress</div>
+        <span class="card-arrow">→</span>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="card reveal" data-modal="nas">
+      <div class="card-glow"></div>
+      <div class="card-icon">💾</div>
+      <div class="card-tags"><span class="tag">NAS</span><span class="tag">RAID</span><span class="tag">Nextcloud</span></div>
+      <h3>Personal Cloud Storage</h3>
+      <p>Self-hosted Nextcloud instance with RAID-backed storage, providing personal file sync, calendar, and contacts — entirely off of Big Tech infrastructure.</p>
+      <div class="card-footer">
+        <div class="card-status"><div class="status-dot"></div>Active</div>
+        <span class="card-arrow">→</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="background: linear-gradient(180deg, transparent, rgba(124,58,237,0.04), transparent);">
+  <p class="section-label reveal">Who I am</p>
+  <h2 class="section-title reveal">About</h2>
+  <div class="section-divider reveal"></div>
+
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>I'm a developer and systems enthusiast who likes to build things end-to-end. From low-level networking and infrastructure to polished frontends — I care about how all the layers fit together.</p>
+      <p>My home lab is my sandbox: a place to break things safely, learn how real infrastructure works, and build tooling I actually use every day.</p>
+      <p>I'm currently looking for opportunities where I can contribute across the stack — ideally somewhere that values curiosity and ownership.</p>
+      <div class="skills-list">
+        <span class="skill-chip">Linux</span>
+        <span class="skill-chip">Docker</span>
+        <span class="skill-chip">Nginx</span>
+        <span class="skill-chip">Python</span>
+        <span class="skill-chip">JavaScript</span>
+        <span class="skill-chip">Bash</span>
+        <span class="skill-chip">Networking</span>
+        <span class="skill-chip">Git</span>
+        <span class="skill-chip">ZimaOS</span>
+        <span class="skill-chip">SQL</span>
+      </div>
+    </div>
+
+    <div class="stat-grid reveal">
+      <div class="stat-box">
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Projects running live</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">18d</div>
+        <div class="stat-label">Server uptime</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Things left to build</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">1</div>
+        <div class="stat-label">Home lab &amp; counting</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Terminal -->
+  <div class="terminal-wrap reveal">
+    <div class="terminal">
+      <div class="terminal-bar">
+        <div class="t-dot r"></div><div class="t-dot y"></div><div class="t-dot g"></div>
+        <div class="terminal-title">bash — yourname@zimaos</div>
+      </div>
+      <div class="terminal-body" id="terminal-body"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="section-label reveal">Let's talk</p>
+  <h2 class="section-title reveal">Contact</h2>
+  <div class="section-divider reveal"></div>
+
+  <div class="contact-inner reveal">
+    <p style="color:var(--grey); font-size:13px; margin-bottom:0.5rem;">
+      Whether you're hiring, collaborating, or just curious about the home lab setup — I'm happy to chat.
+    </p>
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:you@example.com">
+        <div class="contact-link-label"><span class="contact-icon">✉️</span> you@example.com</div>
+        <span>→</span>
+      </a>
+      <a class="contact-link" href="https://github.com/yourusername" target="_blank">
+        <div class="contact-link-label"><span class="contact-icon">🐙</span> github.com/yourusername</div>
+        <span>→</span>
+      </a>
+      <a class="contact-link" href="https://linkedin.com/in/yourusername" target="_blank">
+        <div class="contact-link-label"><span class="contact-icon">💼</span> linkedin.com/in/yourusername</div>
+        <span>→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>Hosted on <span>ZimaOS</span> · Served by <span>Nginx</span></div>
+  <div>Built with care &amp; too many late nights</div>
+</footer>
+
+<!-- MODAL OVERLAY -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modal-close">✕</button>
+    <h2 id="modal-title"></h2>
+    <div class="modal-tags" id="modal-tags"></div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-links" id="modal-links"></div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
